@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CS67 Portfolio | Alka Rani</title>
+  <meta name="description" content="Coursework portfolio website for CS67 Web Technologies." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <div class="logo">
+        <!-- Changed from </> to initials for a cleaner coursework style -->
+        <span class="chip" aria-hidden="true">AR</span>
+        <div>
+          <div class="name">Alka Rani</div>
+          <div class="role">CS67 Web Technologies Portfolio</div>
+        </div>
+      </div>
+
+      <button id="navToggle" class="nav-toggle" aria-controls="nav" aria-expanded="false">
+        Menu
+      </button>
+
+      <nav id="nav" class="nav" aria-label="Primary navigation">
+        <a href="#intro">Intro</a>
+        <a href="#stack">Tech</a>
+        <a href="#work">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="intro" class="intro">
+      <div class="wrap intro-grid">
+        <div class="intro-text">
+          <h1>Building clear, responsive web pages using core front-end skills</h1>
+          <p>
+            This portfolio is created for the CS67 Web Technologies coursework. It demonstrates the use of semantic HTML
+            to structure content, CSS to create a responsive and readable layout, and JavaScript to add interactive
+            features such as navigation control, filtering, and form validation. The overall design focuses on usability,
+            clarity, and consistency to support a strong coursework submission.
+          </p>
+
+          <div class="kpis" aria-label="Skills summary">
+            <div class="kpi">
+              <strong>HTML</strong>
+              <span>Semantic structure</span>
+            </div>
+            <div class="kpi">
+              <strong>CSS</strong>
+              <span>Responsive layout</span>
+            </div>
+            <div class="kpi">
+              <strong>JavaScript</strong>
+              <span>Interaction + validation</span>
+            </div>
+          </div>
+
+          <div class="actions">
+            <a class="btn" href="#work">View Projects</a>
+            <a class="btn btn-ghost" href="#contact">Send Message</a>
+          </div>
+        </div>
+
+        <aside class="note" aria-label="Coursework alignment note">
+          <h2>Coursework Alignment</h2>
+          <p>
+            The features below are included to match typical CS67 assessment requirements. The layout is responsive, the
+            HTML uses clear sectioning and headings, and JavaScript is used to demonstrate interactive behaviour and basic
+            input validation.
+          </p>
+          <ul>
+            <li>Semantic sections and navigation structure</li>
+            <li>Mobile-first responsive layout</li>
+            <li>Reusable cards for consistent UI design</li>
+            <li>Project filtering using JavaScript</li>
+            <li>Client-side form validation (demo)</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="stack" class="section">
+      <div class="wrap">
+        <h2>Tech Stack</h2>
+        <p class="sub">
+          This portfolio demonstrates core front-end technologies required in CS67.
+        </p>
+
+        <div class="grid3">
+          <article class="card">
+            <h3>HTML5</h3>
+            <p>
+              Uses semantic tags and meaningful headings to organise content clearly and improve accessibility.
+            </p>
+          </article>
+          <article class="card">
+            <h3>CSS3</h3>
+            <p>
+              Implements spacing, typography, and responsive layout patterns using a mobile-first approach.
+            </p>
+          </article>
+          <article class="card">
+            <h3>JavaScript</h3>
+            <p>
+              Adds interactive behaviour such as menu toggling, project filtering, and form validation logic.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section section-soft">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Projects</h2>
+            <p class="sub">
+              The following projects represent typical weekly learning tasks and show progress in applying CS67 concepts.
+            </p>
+          </div>
+
+          <div class="filter">
+            <label for="filterSelect">Filter by skill</label>
+            <select id="filterSelect">
+              <option value="all">Show all</option>
+              <option value="html">HTML</option>
+              <option value="css">CSS</option>
+              <option value="js">JavaScript</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="projectGrid" class="project-grid">
+          <article class="proj" data-tag="html">
+            <h3>Semantic Page Structure</h3>
+            <p>
+              Created a one-page layout using semantic elements (header, main, section, footer) and structured headings.
+            </p>
+            <span class="pill">HTML</span>
+          </article>
+
+          <article class="proj" data-tag="css">
+            <h3>Responsive Layout Practice</h3>
+            <p>
+              Designed a responsive grid layout and improved readability using consistent spacing and scalable typography.
+            </p>
+            <span class="pill">CSS</span>
+          </article>
+
+          <article class="proj" data-tag="js">
+            <h3>Project Filtering Feature</h3>
+            <p>
+              Implemented a dropdown filter so the user can view projects by category using JavaScript DOM manipulation.
+            </p>
+            <span class="pill">JavaScript</span>
+          </article>
+
+          <article class="proj" data-tag="js">
+            <h3>Contact Form Validation</h3>
+            <p>
+              Added input validation checks for name, email format, and message length to improve form reliability.
+            </p>
+            <span class="pill">JavaScript</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p class="sub">
+          This form demonstrates client-side validation for coursework purposes (no backend submission).
+        </p>
+
+        <form id="devForm" class="form" novalidate>
+          <div class="row2">
+            <div class="field">
+              <label for="devName">Name</label>
+              <input id="devName" type="text" autocomplete="name" />
+              <small class="err" id="devNameErr"></small>
+            </div>
+            <div class="field">
+              <label for="devEmail">Email</label>
+              <input id="devEmail" type="email" autocomplete="email" />
+              <small class="err" id="devEmailErr"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="devMsg">Message</label>
+            <textarea id="devMsg" rows="5"></textarea>
+            <small class="err" id="devMsgErr"></small>
+          </div>
+
+          <button class="btn" type="submit">Validate & Submit</button>
+          <p id="devStatus" class="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <span>© Alka Rani | CS67 Web Technologies</span>
+      <a href="#intro">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
